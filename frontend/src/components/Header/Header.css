@@ -1,0 +1,114 @@
+*{
+    font-family: Outfit;
+}
+
+.header-background{
+    height: 100%;
+    background: url('/header.png') no-repeat;
+    background-size: contain;
+    padding: 100px;
+
+}
+
+.view-stock-btn:hover{
+    background-color: #979393;
+    transition: background-color 0.3s ease;
+}
+
+@media(max-width:1335px) {
+
+
+    .header-background {
+        max-width: 100%;
+        margin-top: 50px;
+        margin-left: 70px;
+    }
+
+    .header-background p {
+        font-size: med;
+    }
+
+    .header-background h1 {
+        font-size: x;
+        margin-top: -70px;
+        
+    }
+
+    .header-background button {
+        display: none;
+    }
+
+}
+
+
+
+@media(max-width:1050px) {
+    .header-background {
+          margin-top: 50px;
+        }
+
+    .header-background {
+        max-width: 70%;
+    }
+    .header-background p{
+        display: none;
+    }
+    .header-background h1 {
+        font-size: x;
+        margin-top: -70px;
+    }
+    .header-background button{
+        display: none;
+    }
+
+}
+
+@media(max-width:1023px) {
+    .header-background {
+        margin-top: 50px;
+    }
+
+    .header-background {
+        max-width: 70%;
+        margin-left: 100px;
+    }
+
+    .header-background p {
+        display: none;
+    }
+
+    .header-background h1 {
+        font-size: x;
+        margin-top: -70px;
+    }
+
+    .header-background button {
+        display: none;
+    }
+
+}
+
+@media(max-width:750px) {
+    .header-background {
+            margin-top: 50px;
+        }
+    
+        .header-background {
+            max-width: 70%;
+            margin-left: 100px;
+        }
+    
+        .header-background p {
+            display: none;
+        }
+    
+        .header-background h1 {
+            font-size: medium;
+            margin-top: -70px;
+            width: 200px;
+        }
+    
+        .header-background button {
+            display: none;
+        }
+}

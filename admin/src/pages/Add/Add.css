@@ -1,0 +1,24 @@
+.add input{
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.29);
+    padding: 2px;
+    border-radius: 3px 0px 3px 3px;
+    font-size: large;
+}
+.add select {
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.29);
+    padding: 2px;
+    border-radius: 3px 0px 3px 3px;
+    font-size: large;
+}
+
+.add button {
+    border: 1px solid rgba(255, 255, 255, 0.29);
+    color: rgba(255, 255, 255, 0.796);
+    padding: 3px 28px;
+    border-radius: 0%;
+    background-color: rgba(0, 0, 0, 0.546);
+    margin-top: 30px;
+    
+}
